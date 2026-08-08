@@ -38,6 +38,8 @@ params:
   ShowCodeCopyButtons: true
   #ShareButtons: true
 
+  comments: true
+
   customCSS: ["css/extended/custom.css"]
 
 caches:
