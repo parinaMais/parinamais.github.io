@@ -43,9 +43,13 @@
 
         if (iframe) {
             updateGiscusTheme();
-            clearInterval(giscusChecker);
         }
     }, 100);
+
+    // fixing the loading wrong color error
+    setTimeout(() => {
+        clearInterval(giscusChecker);
+    }, 5000);
 
     const observer = new MutationObserver(() => {
         updateGiscusTheme();
