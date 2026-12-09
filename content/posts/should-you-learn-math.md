@@ -1,7 +1,7 @@
 ---
 title: 'Should You Learn Math?'
 summary: 'A discussion on math, AI, and learning!'
-date: '2026-08-08T01:55:16-03:00'
+date: '2026-12-09T01:55:16-03:00'
 draft: false
 cover:
     image: img/08_cover.png
