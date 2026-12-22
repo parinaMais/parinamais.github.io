@@ -23,15 +23,15 @@ params:
     - name: linkedin
       url: "https://www.linkedin.com/in/parinamais/"
     - name: bluesky
-      url: "https://bsky.app/profile/parinamais.bsky.social"
+      url: "https://bsky.app/profile/gameswithoscar.bsky.social"
     - name: itchio
       url: "https://parinamais.itch.io/"
     - name: artstation
       url: "https://www.artstation.com/parinamais"
     - name: instagram
-      url: "https://www.instagram.com/parinamais/"
+      url: "https://www.instagram.com/gameswithoscar/"
     - name: x
-      url: "https://x.com/parinamais"
+      url: "https://x.com/gameswithoscar"
 
   ShowBreadCrumbs: true
   #ShowReadingTime: true
